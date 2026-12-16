@@ -59,6 +59,10 @@ The pruning percentage applies to the FFN hidden channels. Each arrow shows **af
 | 98% | 41 | 52.2M | 73.4% → 76.1% | 74.9% → 76.3% |
 | 99% | 20 | 51.7M | — | 74.6% → 76.2% |
 
+![Rational and GELU panels compare validation accuracy after pruning and retraining versus 80 additional compact-training epochs. Dashed lines mark unpruned baselines. At 98% pruning, Rational rises from 73.4% to 76.1%, versus 76.2% unpruned.](assets/pruning-accuracy.svg)
+
+[View the plotting script](figures/plot.py)
+
 At **98% FFN pruning**, the hidden width fell from 2,048 to 41 channels and the whole model shrank from **101M to 52.2M parameters**. After retraining, the rational model reached **76.1%** validation accuracy, 0.1 percentage points below its original baseline. The rational model had higher final accuracy at every tested level from 85% through 96%. At 98%, GELU narrowly led with 76.3%.
 
 ### What happened during retraining?
