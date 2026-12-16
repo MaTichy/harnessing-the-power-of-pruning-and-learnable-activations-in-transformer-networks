@@ -94,7 +94,7 @@ On Imagenette, the compact models came close to or exceeded their original valid
 
 > **Later review of the 2023 implementation**
 >
-> A [later code review](https://github.com/MaTichy/lottery-tickets-as-dense-networks-portfolio/tree/main/revisit) identified two concerns. Independent row and column selections could reconnect different neurons. PyTorch could also overwrite a reset applied to a temporary masked weight at the next forward pass. Whether the original initialization yielded a winning ticket remains open.
+> A [later code review](https://github.com/MaTichy/lottery-tickets-as-dense-networks/tree/main/revisit) identified two concerns. Independent row and column selections could reconnect different neurons. PyTorch could also overwrite a reset applied to a temporary masked weight at the next forward pass. Whether the original initialization yielded a winning ticket remains open.
 
 ## CPU example
 
@@ -109,4 +109,4 @@ python -m unittest discover -s tests -v
 
 ---
 
-Follow-up · [Lottery Tickets as Dense Networks](https://github.com/MaTichy/lottery-tickets-as-dense-networks-portfolio) · [Independent review of rewinding and packing](https://github.com/MaTichy/lottery-tickets-as-dense-networks-portfolio/tree/main/revisit)
+Follow-up · [Lottery Tickets as Dense Networks](https://github.com/MaTichy/lottery-tickets-as-dense-networks) · [Independent review of rewinding and packing](https://github.com/MaTichy/lottery-tickets-as-dense-networks/tree/main/revisit)
