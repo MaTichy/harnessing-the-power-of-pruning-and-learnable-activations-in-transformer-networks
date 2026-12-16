@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.so
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Experiments (keep results.json, ignore logs)
+experiments/logs/
+
+# Data & models
+data/
+datasets/
+lightning_logs/
+pruned_models/
+rationals_coeff/
+rational_trained_models/
+*.ckpt
+*.pth
+
+# Logs
+*.log
+log/
+profile_logs/
+
+# Checkpoints
+checkpoints/
+
+# Claude Code
+.claude/
+*.jsonl
+
+# Thesis PDF (too large for git)
+thesis.pdf
+
+*.pt
+*.safetensors
+.env*
+.ruff_cache/
+.pytest_cache/

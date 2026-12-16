@@ -1,0 +1,15 @@
+[project]
+name = "simplevit-rational-activations"
+version = "1.0.0"
+description = "B.Sc. thesis on rational activations and structured pruning in SimpleViT."
+dependencies = [
+    "torch>=2.2,<3",
+    "numpy>=1.24",
+    "numpy<2; platform_system == 'Darwin' and platform_machine == 'x86_64' and python_version < '3.13'",
+]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

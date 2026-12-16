@@ -1,0 +1,3 @@
+dataset,rational_initialization,train_accuracy,validation_loss,validation_accuracy
+Imagenette,GELU,0.668,0.781,0.672
+Imagenette,torch.randn,0.673,0.764,0.68

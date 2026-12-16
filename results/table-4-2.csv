@@ -1,0 +1,17 @@
+dataset,activation,train_accuracy,validation_loss,validation_accuracy
+Fashion-MNIST,ReLU,0.871,0.335,0.877
+Fashion-MNIST,GELU,0.868,0.332,0.877
+Fashion-MNIST,SiLU,0.862,0.342,0.872
+Fashion-MNIST,Rational,0.941,0.414,0.886
+CIFAR-10,ReLU,0.584,1.13,0.568
+CIFAR-10,GELU,0.584,1.12,0.572
+CIFAR-10,SiLU,0.563,1.16,0.559
+CIFAR-10,Rational,0.749,1.1,0.599
+SVHN,ReLU,0.889,0.542,0.851
+SVHN,GELU,0.892,0.533,0.852
+SVHN,SiLU,0.868,0.528,0.842
+SVHN,Rational,0.94,0.771,0.85
+Imagenette,ReLU,0.522,1.17,0.569
+Imagenette,GELU,0.531,1.15,0.574
+Imagenette,SiLU,0.523,1.13,0.564
+Imagenette,Rational,0.597,1.03,0.623

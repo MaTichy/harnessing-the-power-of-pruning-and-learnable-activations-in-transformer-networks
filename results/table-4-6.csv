@@ -1,0 +1,9 @@
+ffn_pruned_pct_as_printed,activation,validation_accuracy_with_retraining,validation_accuracy_without_retraining,difference_without_minus_with_as_printed
+85,GELU,0.764,0.774,+0.01
+89,GELU,0.767,0.761,-0.006
+89,GELU,0.767,0.761,-0.006
+92,GELU,0.763,0.758,-0.005
+94,GELU,0.767,0.763,-0.004
+96,GELU,0.762,0.781,+0.021
+98,GELU,0.763,0.77,+0.014
+99,GELU,0.762,0.773,+0.011

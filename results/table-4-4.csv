@@ -1,0 +1,16 @@
+ffn_pruned_pct,activation,validation_accuracy_after_pruning_training,validation_accuracy_after_compact_training,parameters_millions,hidden_width,difference_to_base_as_printed
+85,Rational,0.755,0.773,58.7,307,+0.011
+85,GELU,0.758,0.764,58.7,307,+0.024
+89,Rational,0.749,0.777,56.7,225,+0.015
+89,GELU,0.755,0.767,56.7,225,+0.027
+90,Rational,0.750,0.774,56.2,205,+0.012
+90,GELU,0.756,0.767,56.2,205,+0.027
+92,Rational,0.743,0.773,55.2,164,+0.011
+92,GELU,0.755,0.763,55.2,164,+0.023
+94,Rational,0.742,0.772,54.2,123,+0.01
+94,GELU,0.753,0.767,54.2,123,+0.027
+96,Rational,0.741,0.772,53.2,82,+0.01
+96,GELU,0.751,0.762,53.2,82,+0.023
+98,Rational,0.734,0.761,52.2,41,-0.001
+98,GELU,0.749,0.763,52.2,41,+0.023
+99,GELU,0.746,0.762,51.7,20,+0.022

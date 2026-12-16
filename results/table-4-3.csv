@@ -1,0 +1,3 @@
+simplevit,activation,validation_accuracy,validation_loss,train_accuracy,parameters_millions,hidden_width
+L,Rational,0.762,0.743,0.889,101,2048
+L,GELU,0.740,0.777,0.812,101,2048
